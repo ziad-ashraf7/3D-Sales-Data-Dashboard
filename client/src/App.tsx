@@ -8,7 +8,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-black-50 p-4">
-      <h1 className="text-3xl font-bold text-center mb-6">AALLIE Sales Dashboard</h1>
+      <h1 className="text-3xl font-bold text-center mb-6">Sales Dashboard</h1>
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <div className=" shadow rounded p-4">
           <h2 className="text-xl font-semibold mb-4">Data Entry</h2>
